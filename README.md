@@ -49,7 +49,7 @@ Muitos destes patches foram feitos **em cima de traduções de fãs em inglês (
 
 <!-- Preencha os nomes dos grupos/autores acima conforme o leia-me de cada patch em inglês/espanhol. -->
 
-Tradução para PT-BR: *(seu nome ou apelido aqui)*.
+Tradução para PT-BR: **LordDoom**.
 
 ## Aviso
 
